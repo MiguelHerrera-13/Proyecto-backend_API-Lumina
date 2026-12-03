@@ -7,6 +7,7 @@ import com.miguel.api_lumina.dto.TurnoRecurrenteResponseDTO;
 import com.miguel.api_lumina.dto.TurnoRequestDTO;
 import com.miguel.api_lumina.dto.TurnoResponseDTO;
 import com.miguel.api_lumina.service.TurnoService;
+import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
@@ -22,6 +23,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/turnos")
+@Tag(name = "Turnos", description = "Gestión de turnos, recurrencias, cancelaciones y reprogramaciones")
 public class TurnoController {
 
     private final TurnoService turnoService;

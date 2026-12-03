@@ -3,6 +3,7 @@ package com.miguel.api_lumina.controller;
 import com.miguel.api_lumina.dto.TratamientoRequestDTO;
 import com.miguel.api_lumina.dto.TratamientoResponseDTO;
 import com.miguel.api_lumina.service.TratamientoService;
+import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -12,6 +13,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/tratamientos")
+@Tag(name = "Tratamientos", description = "Gestión de tratamientos médicos por paciente")
 public class TratamientoController {
 
     private final TratamientoService tratamientoService;

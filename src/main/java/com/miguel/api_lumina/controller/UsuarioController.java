@@ -3,6 +3,7 @@ package com.miguel.api_lumina.controller;
 import com.miguel.api_lumina.dto.UsuarioRequestDTO;
 import com.miguel.api_lumina.dto.UsuarioResponseDTO;
 import com.miguel.api_lumina.service.UsuarioService;
+import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -18,6 +19,7 @@ import java.util.Optional;
 
 @RestController
 @RequestMapping("/api/usuarios")
+@Tag(name = "Usuarios", description = "Registro, consulta y baja de usuarios")
 public class UsuarioController {
 
     private final UsuarioService usuarioService;

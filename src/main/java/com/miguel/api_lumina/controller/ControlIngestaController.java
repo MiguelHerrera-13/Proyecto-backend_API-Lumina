@@ -4,6 +4,7 @@ import com.miguel.api_lumina.dto.ControlIngestaRequestDTO;
 import com.miguel.api_lumina.dto.ControlIngestaResponseDTO;
 import com.miguel.api_lumina.dto.ResumenIngestaResponseDTO;
 import com.miguel.api_lumina.service.ControlIngestaService;
+import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -13,6 +14,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/reportes-diarios")
+@Tag(name = "Control de Ingesta", description = "Registro y consulta de alimentación e hidratación diaria")
 public class ControlIngestaController {
 
     private final ControlIngestaService controlIngestaService;

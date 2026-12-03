@@ -5,6 +5,7 @@ import com.miguel.api_lumina.dto.PacienteRequestDTO;
 import com.miguel.api_lumina.dto.PacienteResponseDTO;
 import com.miguel.api_lumina.entity.PacienteEntity;
 import com.miguel.api_lumina.service.PacienteService;
+import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -17,6 +18,7 @@ import java.util.stream.Collectors;
 
 @RestController
 @RequestMapping("/api/pacientes")
+@Tag(name = "Pacientes", description = "Gestión de pacientes, asignaciones de profesionales/familiares e historial")
 public class PacienteController {
 
     private final PacienteService pacienteService;

@@ -3,6 +3,7 @@ package com.miguel.api_lumina.controller;
 import com.miguel.api_lumina.dto.IncidenteRequestDTO;
 import com.miguel.api_lumina.dto.IncidenteResponseDTO;
 import com.miguel.api_lumina.service.IncidenteService;
+import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -12,6 +13,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/reportes-diarios")
+@Tag(name = "Incidentes", description = "Registro y consulta de incidentes asociados a reportes diarios")
 public class IncidenteController {
 
     private final IncidenteService incidenteService;

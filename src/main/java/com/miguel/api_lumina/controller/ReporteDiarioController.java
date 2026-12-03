@@ -4,6 +4,7 @@ import com.miguel.api_lumina.dto.ReporteDiarioRequestDTO;
 import com.miguel.api_lumina.dto.ReporteDiarioResponseDTO;
 import com.miguel.api_lumina.entity.ReporteDiarioEntity;
 import com.miguel.api_lumina.service.ReporteDiarioService;
+import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -14,6 +15,7 @@ import java.util.stream.Collectors;
 
 @RestController
 @RequestMapping("/api/reportes-diarios")
+@Tag(name = "Reportes Diarios", description = "Registro y consulta de reportes diarios por turno")
 public class ReporteDiarioController {
 
     private final ReporteDiarioService reporteDiarioService;
