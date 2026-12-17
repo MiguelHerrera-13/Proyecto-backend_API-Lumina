@@ -39,6 +39,9 @@ public class MedicamentoEntity {
     @Column(name = "activo")
     private Boolean activo = true;
 
+    @Column(name = "distribuidor)")
+    private String distribuidor;
+
     public MedicamentoEntity() {
     }
 
